@@ -1,0 +1,8 @@
+# Replays the my-workflow guards over every pull request (rule G10): hooks are not live in
+# every session, so this catches what slipped past them before the merge. Copied from the
+# plugin's README, "Install in a project", step 7.
+name: Guard replay
+on: pull_request
+jobs:
+  replay:
+    uses: priyanahubadhana/my-workflow/.github/workflows/replay-guards.yml@main
